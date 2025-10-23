@@ -1,0 +1,43 @@
+# Node modules
+node_modules/
+npm-debug.log
+yarn-error.log
+yarn-debug.log
+.pnpm-debug.log
+
+# Expo
+.expo/
+.expo-shared/
+*.expo
+web-build/
+
+# Build outputs
+android/
+ios/
+dist/
+build/
+
+# Logs
+*.log
+
+# IDEs and editors
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# macOS
+.DS_Store
+
+# Environment variables
+.env
+.env.*.local
+
+# Packager
+.expo-packager-cache
+.cache
+
+# Misc
+*.keystore
+*.p12
+*.jks
